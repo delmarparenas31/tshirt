@@ -1,0 +1,112 @@
+@import "tailwindcss";
+/* 60% WHITE */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* Layout */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* NAVBAR (mostly white, small black accents) */
+.navbar {
+  background:  #ffffff;
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #f97316; /* 30% orange accent */
+}
+
+/* HERO (30% ORANGE) */
+.hero {
+  background: #f97316;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  background: white;
+  color: #f97316;
+  border: none;
+  padding: 12px 30px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* PRODUCTS SECTION (white dominant) */
+.products {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* PRODUCT CARD */
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  padding: 20px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.price {
+  color: #f97316; /* orange accent */
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* BLACK (10%) buttons + footer */
+.black-btn {
+  background: #111111;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#footer {
+  background: #f97316;
+  color: white;
+  padding: 40px 0;
+  text-align: center;
+}
